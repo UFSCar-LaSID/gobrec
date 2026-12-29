@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "gobrec"
-version = "1.0.8"
+version = "1.1.2"
 description = "GOBRec: GPU Optimized Bandits Recommender"
 readme = "pypi_README.md"
 
